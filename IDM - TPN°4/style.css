@@ -1,0 +1,70 @@
+body{background-color: white !important;
+    color: white !important; 
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif !important;
+}
+
+.franja{
+    width: 100%;
+    height: 60px;
+    background-color: black;
+    border-color: darkred;
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.franja2{
+    width: 100%;
+    height: 50px;
+    background-color: black;
+}
+.contenido-tienda {
+    display: flex;
+    align-items: center; 
+    gap: 400px;
+}
+
+.boton1{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    width: 300px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.boton2{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    width: 300px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.boton3{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    width: 300px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.botones{
+     display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+img{
+    margin-left: 50px;
+}
